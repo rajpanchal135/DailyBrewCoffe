@@ -1,0 +1,61 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-11-26T16:10:00,email,Still waiting for my tracking number on DB10233,open
+T504,9821318464,2026-11-26T16:00:00,email,Need update on my coffee order.,open
+T505,9821318464,2026-11-25T14:00:00,email,"Order still shows packed, when will it ship?",open
+T506,9865625330,2026-11-26T15:00:00,email,"My package is delayed beyond 7 days, please escalate.",open
+T507,9865625330,2026-11-25T09:00:00,chat,Where is my order? It has been days.,open
+T508,9884252722,2026-11-26T08:00:00,email,"My package is delayed beyond 7 days, please escalate.",open
+T509,9884252722,2026-11-25T11:00:00,chat,"My package is delayed beyond 7 days, please escalate.",open
+T510,9852091325,2026-11-26T10:00:00,email,Can you share the tracking link for my shipment?,open
+T511,9852091325,2026-11-25T16:00:00,whatsapp,Where is my order? It has been days.,open
+T512,9878064830,2026-11-26T10:00:00,whatsapp,Where is my order? It has been days.,open
+T513,9878064830,2026-11-25T14:00:00,chat,Courier says delivered but I have not received it.,open
+T514,9876500099,2026-11-26T15:00:00,whatsapp,"Placed order yesterday, no confirmation yet.",open
+T515,9899774697,2026-11-21T08:00:00,email,"My package is delayed beyond 7 days, please escalate.",closed
+T516,9868942178,2026-11-21T16:00:00,whatsapp,Can you share the tracking link for my shipment?,open
+T517,9848285503,2026-11-25T13:00:00,whatsapp,"My package is delayed beyond 7 days, please escalate.",open
+T518,9858586340,2026-11-26T08:00:00,chat,Need update on my coffee order.,open
+T519,9848285503,2026-11-26T08:00:00,chat,Need update on my coffee order.,open
+T520,9853524491,2026-11-22T09:00:00,email,Can you share the tracking link for my shipment?,open
+T521,9868450095,2026-11-26T05:00:00,chat,"Order still shows packed, when will it ship?",open
+T522,9888183110,2026-11-25T07:00:00,chat,Need update on my coffee order.,open
+T523,9811646234,2026-11-23T10:00:00,chat,"Order still shows packed, when will it ship?",closed
+T524,9892613013,2026-11-21T17:00:00,email,"My package is delayed beyond 7 days, please escalate.",open
+T525,9838427073,2026-11-22T15:00:00,chat,Need update on my coffee order.,open
+T526,9888461803,2026-11-18T05:00:00,chat,"My package is delayed beyond 7 days, please escalate.",open
+T527,9839738898,2026-11-20T08:00:00,whatsapp,Where is my order? It has been days.,open
+T528,9898436473,2026-11-25T06:00:00,email,Where is my order? It has been days.,open
+T529,9865625330,2026-11-19T10:00:00,chat,Courier says delivered but I have not received it.,open
+T530,9843567615,2026-11-21T16:00:00,whatsapp,Need update on my coffee order.,closed
+T531,9838538251,2026-11-17T11:00:00,chat,Courier says delivered but I have not received it.,open
+T532,9811031743,2026-11-18T08:00:00,email,Courier says delivered but I have not received it.,open
+T533,9885958181,2026-11-27T15:00:00,whatsapp,Need update on my coffee order.,open
+T534,9810289289,2026-11-27T07:00:00,email,Can you share the tracking link for my shipment?,open
+T535,9877624084,2026-11-24T05:00:00,email,Courier says delivered but I have not received it.,open
+T536,9868475513,2026-11-27T10:00:00,whatsapp,Where is my order? It has been days.,open
+T537,9898930456,2026-11-19T08:00:00,chat,"My package is delayed beyond 7 days, please escalate.",closed
+T538,9881200181,2026-11-18T12:00:00,whatsapp,Courier says delivered but I have not received it.,open
+T539,9887277086,2026-11-25T14:00:00,chat,Can you share the tracking link for my shipment?,open
+T540,9898436473,2026-11-18T08:00:00,email,Courier says delivered but I have not received it.,open
+T541,9824524825,2026-11-27T15:00:00,email,"Order still shows packed, when will it ship?",open
+T542,9811031743,2026-11-19T15:00:00,whatsapp,Need update on my coffee order.,open
+T543,9819165226,2026-11-24T14:00:00,email,Courier says delivered but I have not received it.,open
+T544,9895822412,2026-11-23T07:00:00,email,Need update on my coffee order.,closed
+T545,9835556386,2026-11-25T12:00:00,chat,Can you share the tracking link for my shipment?,open
+T546,9840158366,2026-11-17T15:00:00,chat,Courier says delivered but I have not received it.,open
+T547,9827013243,2026-11-20T10:00:00,chat,"My package is delayed beyond 7 days, please escalate.",open
+T548,9831980274,2026-11-19T08:00:00,email,"My package is delayed beyond 7 days, please escalate.",open
+T549,9893893865,2026-11-26T14:00:00,chat,Need update on my coffee order.,open
+T550,9891737913,2026-11-25T08:00:00,chat,Where is my order? It has been days.,closed
+T551,9891883846,2026-11-26T05:00:00,whatsapp,Can you share the tracking link for my shipment?,closed
+T552,9864038913,2026-11-18T05:00:00,chat,Where is my order? It has been days.,closed
+T553,9869038700,2026-11-25T10:00:00,email,"Order still shows packed, when will it ship?",closed
+T554,9853389073,2026-11-22T10:00:00,email,Courier says delivered but I have not received it.,open
+T555,9830767532,2026-11-26T05:00:00,email,"Order still shows packed, when will it ship?",open
+T556,9822201654,2026-11-21T06:00:00,email,"Order still shows packed, when will it ship?",closed
+T557,9881481992,2026-11-24T05:00:00,email,"Order still shows packed, when will it ship?",open
+T558,9835708194,2026-11-24T08:00:00,chat,Where is my order? It has been days.,open
+T559,9867723010,2026-11-23T15:00:00,whatsapp,Can you share the tracking link for my shipment?,closed
+T560,9882238741,2026-11-17T08:00:00,chat,Can you share the tracking link for my shipment?,open

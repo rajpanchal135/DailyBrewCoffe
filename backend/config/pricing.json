@@ -1,0 +1,35 @@
+{
+  "pricing_source": "Official published provider list rates (dev runs use free tier = ₹0.00 actual spend)",
+  "pricing_date": "2026-12-14",
+  "usd_to_inr": 84.0,
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "input_per_1m_usd": 0.30,
+      "output_per_1m_usd": 2.50
+    },
+    "gemini-3.1-flash-lite": {
+      "input_per_1m_usd": 0.30,
+      "output_per_1m_usd": 2.50
+    },
+    "gemini-2.5-flash": {
+      "input_per_1m_usd": 0.30,
+      "output_per_1m_usd": 2.50
+    },
+    "llama-3.1-8b-instant": {
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.08
+    },
+    "llama-3.3-70b-versatile": {
+      "input_per_1m_usd": 0.59,
+      "output_per_1m_usd": 0.79
+    },
+    "gpt-4o-mini": {
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.60
+    },
+    "claude-3-5-haiku-latest": {
+      "input_per_1m_usd": 0.80,
+      "output_per_1m_usd": 4.00
+    }
+  }
+}

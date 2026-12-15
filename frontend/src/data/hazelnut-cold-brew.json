@@ -1,0 +1,75 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "subtitle": "200 ml × 6 pack • Roasted Hazelnut & 100% Arabica",
+  "badge": "New Flavor",
+  "accentColor": "#7c3aed",
+  "price": 580,
+  "mrp": 640,
+  "currency": "₹",
+  "caffeinePerBottle": "145 mg caffeine per 200 ml bottle",
+  "shelfLife": "Keep refrigerated at 2–6°C • Finish within 7 days of opening",
+  "benefits": [
+    {
+      "title": "Natural Roasted Hazelnut Aroma",
+      "detail": "Infused with natural hazelnut extract for a nutty, dessert-like finish without heavy syrups."
+    },
+    {
+      "title": "No Artificial Preservatives",
+      "detail": "Crafted from 100% Chikmagalur Arabica beans steeped cold for 16 hours."
+    },
+    {
+      "title": "Cafe-Style Iced Latte Base",
+      "detail": "Pairs effortlessly with milk, almond milk, or ice for an instant 30-second hazelnut iced coffee."
+    }
+  ],
+  "ingredients": [
+    "Filtered water",
+    "100% single-origin Chikmagalur Arabica coffee extract (11.5%)",
+    "Natural roasted hazelnut flavor"
+  ],
+  "howToServe": [
+    "Serve chilled straight from the fridge (2–6°C).",
+    "Pour over ice as-is for a crisp nutty black brew, or top with cold milk for a hazelnut iced latte.",
+    "Reseal tightly and consume within 7 days after opening."
+  ],
+  "faqs": [
+    {
+      "q": "Is the hazelnut flavor sweetened?",
+      "a": "No added cane sugar is used—you get natural roasted hazelnut aroma so you can control your own sweetness."
+    },
+    {
+      "q": "Does it contain real tree nuts?",
+      "a": "It uses natural hazelnut flavoring; if you have a severe nut allergy, please consult your doctor before consuming."
+    },
+    {
+      "q": "How long does the 6-pack last?",
+      "a": "Unopened bottles stay fresh up to 30 days at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "q": "How fast does it ship?",
+      "a": "Orders ship in 1–2 business days and deliver in 3–7 business days across India with free shipping above ₹499."
+    }
+  ],
+  "reviews": {
+    "average": 4.9,
+    "count": 89,
+    "items": [
+      {
+        "author": "Kavya N.",
+        "rating": 5,
+        "comment": "The hazelnut aroma is amazing without tasting overly sweet or artificial."
+      },
+      {
+        "author": "Vikram T.",
+        "rating": 5,
+        "comment": "Pour this over ice with a splash of milk and it beats ₹300 cafe drinks."
+      },
+      {
+        "author": "Meera D.",
+        "rating": 5,
+        "comment": "Ordered the 6-pack twice already. Smooth, aromatic, and super convenient."
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "avg_input_tokens": 923.5,
+    "avg_output_tokens": 28.9,
+    "est_cost_per_1000_inr": 29.33,
+    "avg_latency_s": 2.386,
+    "good_answers": 14,
+    "total": 15
+  },
+  "optimized": {
+    "avg_input_tokens": 244.4,
+    "avg_output_tokens": 26.4,
+    "est_cost_per_1000_inr": 11.7,
+    "avg_latency_s": 5.784,
+    "good_answers": 14,
+    "total": 15
+  },
+  "cost_formula": "((avg_input_tokens * 1000 / 1e6) * input_usd + (avg_output_tokens * 1000 / 1e6) * output_usd) * usd_to_inr"
+}

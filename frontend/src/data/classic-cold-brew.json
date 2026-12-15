@@ -1,0 +1,74 @@
+{
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "subtitle": "200 ml × 6 pack • Ready-to-Drink 100% Arabica",
+  "badge": "Bestseller",
+  "accentColor": "#4f46e5",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "caffeinePerBottle": "150 mg caffeine per 200 ml bottle",
+  "shelfLife": "Keep refrigerated at 2–6°C • Finish within 7 days of opening",
+  "benefits": [
+    {
+      "title": "18-Hour Slow Steep",
+      "detail": "Brewed cold with Chikmagalur single-origin Arabica for smooth, low-acidity flavor without bitterness."
+    },
+    {
+      "title": "Zero Added Sugar & Dairy",
+      "detail": "Clean 5-calorie black coffee with zero preservatives—100% vegetarian and vegan-friendly."
+    },
+    {
+      "title": "Grab-and-Go 200 ml Bottles",
+      "detail": "Consistent 150 mg caffeine boost chilled and ready in 10 seconds—no brewing gear needed."
+    }
+  ],
+  "ingredients": [
+    "Filtered water",
+    "100% single-origin Chikmagalur Arabica coffee extract (12%)"
+  ],
+  "howToServe": [
+    "Chill the 200 ml bottle at 2–6°C before opening.",
+    "Shake gently, pour over a glass of ice, and enjoy black—or add 50 ml oat or dairy milk.",
+    "Once opened, keep refrigerated and finish within 7 days."
+  ],
+  "faqs": [
+    {
+      "q": "How much caffeine is in one bottle?",
+      "a": "Each 200 ml bottle of Daily Brew Classic Cold Brew contains about 150 mg of natural caffeine."
+    },
+    {
+      "q": "How should I store the 6-pack?",
+      "a": "Keep bottles refrigerated at 2–6°C. Unopened bottles stay fresh for up to 30 days; finish within 7 days once opened."
+    },
+    {
+      "q": "Does it contain sugar or milk?",
+      "a": "No. Classic Black cold brew has zero added sugar, zero dairy, and no artificial preservatives."
+    },
+    {
+      "q": "Do I get free shipping on one 6-pack?",
+      "a": "Yes! At ₹540, one 6-pack qualifies for free shipping across India (orders ₹499 and above)."
+    }
+  ],
+  "reviews": {
+    "average": 4.8,
+    "count": 142,
+    "items": [
+      {
+        "author": "Ananya M.",
+        "rating": 5,
+        "comment": "Super smooth with zero sour aftertaste. My morning commute lifesaver!"
+      },
+      {
+        "author": "Rohan K.",
+        "rating": 5,
+        "comment": "Tastes like cafe-grade cold brew right out of the fridge. Zero sugar is a huge plus."
+      },
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "comment": "Great caffeine kick and arrives well chilled. Love it over ice with oat milk."
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "default_country": "IN",
+  "countries": {
+    "IN": {
+      "name": "India",
+      "currency": "INR",
+      "currency_symbol": "₹",
+      "languages": ["en", "hi"],
+      "overlay_dir": null,
+      "support_channel": "WhatsApp & support@dailybrew.in (Mon-Sat, 9 AM-7 PM IST)"
+    },
+    "AE": {
+      "name": "United Arab Emirates (Dubai)",
+      "currency": "AED",
+      "currency_symbol": "AED ",
+      "languages": ["en", "ar"],
+      "overlay_dir": "kb_ae",
+      "support_channel": "WhatsApp UAE & dubai-support@dailybrew.in (Sun-Fri, 9 AM-7 PM GST)"
+    }
+  }
+}
